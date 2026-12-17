@@ -1,0 +1,11 @@
+/* Digital Vault tokens. Values marked (assumed) were not given in the spec. */
+:root {
+  --surface: #f7f9fb; --surface-low: #f2f4f6; --surface-mid: #eceef0; /* (assumed) */
+  --surface-highest: #e0e3e5; --surface-lowest: #ffffff;
+  --primary: #003178; --primary-container: #0d47a1; --surface-tint: #2b5bb5;
+  --on-surface: #191c1e; --on-surface-variant: #434653; /* (assumed) */
+  --outline-variant: #c3c6d4;
+  --tertiary-container: #005460; --on-tertiary-container: #34cee6; --tertiary-fixed-dim: #44d8f1;
+  --on-tertiary-fixed-variant: #004f58; /* (assumed) */
+  --error: #ba1a1a;
+}

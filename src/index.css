@@ -1,0 +1,24 @@
+@import './design/tokens.css';
+@tailwind base; @tailwind components; @tailwind utilities;
+@layer base {
+  html { background: #eef1f4; }
+  body { @apply text-on-surface font-sans antialiased; font-weight: 400; background: radial-gradient(1100px 520px at 8% -8%, #ffffff 0%, rgba(255,255,255,0) 70%), linear-gradient(135deg, #e6eaef 0%, #f3f5f8 100%); background-attachment: fixed; }
+  h1, h2, h3 { @apply font-display font-light; letter-spacing: -0.03em; line-height: 1.1; }
+  h1 { letter-spacing: -0.04em; }
+  :focus-visible { outline: 2px solid var(--surface-tint); outline-offset: 2px; }
+}
+@layer components {
+  .glass { background: rgba(255,255,255,0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+  .ghost-border { border: 1px solid color-mix(in srgb, var(--outline-variant) 35%, transparent); }
+}
+@keyframes drawer-in { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@keyframes drawer-out { from { transform: translateX(0); } to { transform: translateX(100%); } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fade-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes pop-in { from { opacity: 0; transform: translateY(10px) scale(0.98); } to { opacity: 1; transform: none; } }
+.anim-drawer-in { animation: drawer-in 0.34s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.anim-drawer-out { animation: drawer-out 0.22s ease-in both; }
+.anim-fade-in { animation: fade-in 0.25s ease-out both; }
+.anim-fade-out { animation: fade-out 0.22s ease-in both; }
+.anim-pop-in { animation: pop-in 0.22s ease-out both; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation-duration: 0.01ms !important; } }
